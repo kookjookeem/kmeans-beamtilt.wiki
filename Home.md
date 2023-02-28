@@ -46,7 +46,7 @@ The script saves `km_groups.csv`, `km_centers.csv`, and `km_plot.png`.
 ![image](https://user-images.githubusercontent.com/124703229/221966633-8113177a-e727-4472-96c7-9bba0aaf2545.png)
 
 ## Edit micrograph symlink filenames
-You can either start from your raw movies or motioncorrected micrographs. This page will cover steps for working with micrographs that were aligned in cryoSPARC with `Patch Motion`. For raw movies, the procedures are about the same up until the Import step, but you would need to run motioncorrection and CTF estimation steps first to split classes via `Exposure Group Utilities`.
+You can either start from your raw movies or motioncorrected micrographs. This page will cover the steps for working with micrographs that were aligned in cryoSPARC with `Patch Motion`. For raw movies, the procedures are about the same up until the Import step, but you would need to run motioncorrection and CTF estimation steps first to split classes via `Exposure Group Utilities`.
 
 ### Create symbolic links
 `mkdir mics`  
