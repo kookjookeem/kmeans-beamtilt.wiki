@@ -53,7 +53,7 @@ You can either start from your raw movies or motioncorrected micrographs. This p
 `cd mics`  
 `for file in path/to/micrographs/*mrc; do ln -s $file .; done`
 
-If the symlinked files have UIDs added by cryoSPARC, remove them.
+If the symlinked files have UIDs added by cryoSPARC, remove them.  
 `​for file in *mrc; do mv "$file" "$(echo $file | cut -c 23-)"; done​`
 
 Run `add_class.sh​`
