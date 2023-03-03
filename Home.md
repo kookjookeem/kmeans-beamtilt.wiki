@@ -34,8 +34,8 @@ Extract filename, image_shift_x, image_shift_y. Save as `micrographs.csv`.
 `conda create -n km_beamtilt -c conda-forge scikit-learn pandas matplotlib`  
 `conda activate km_beamtilt`
 
-## Run `kmeans_group.py`
-Open `kmeans_group.py` and set numbers of clusters (`k`) and the input csv file (`mic_csv`).  
+## Run `kmeans_groups.py`
+Open `kmeans_groups.py` and set numbers of clusters (`k`) and the input csv file (`mic_csv`).  
 I recommend starting from the number of holes you see in your lower magnification images used for exposure targeting. Once you run the script and see the result scatterplot, you will hopefully have a better idea of what number `k` should be for your dataset.
 
 The script saves `km_groups.csv`, `km_centers.csv`, and `km_plot.png`.  
