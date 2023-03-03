@@ -54,7 +54,7 @@ You can either start from your raw movies or motioncorrected micrographs. This p
 `for file in path/to/motioncorrected/micrographs/*dose*mrc; do ln -s $file .; done`
 
 If the symlinks have UIDs added by cryoSPARC, remove them.  
-`​for file in *mrc; do mv "$file" "${$file:22)"; done​`
+`​for file in *mrc; do mv "$file" "${file:22)"; done​`
 
 You might also want to edit the filenames in `km_groups.csv​` to match the micrograph names to the symlinked micrographs (e.g. from `*enn.mrc` to `*enn.frames_patch_aligned_doseweighted.mrc`).
 ### Run `add_class.sh​`
