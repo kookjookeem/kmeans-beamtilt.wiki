@@ -35,7 +35,7 @@ Extract filename, image_shift_x, image_shift_y. Save as `micrographs.csv`.
 `conda activate km_beamtilt`
 
 ## Running `kmeans_groups.py`
-Usage: `kmeans_groups.py k inputcsv`
+Usage: `kmeans_groups.py k inputcsv` (i.e. `kmeans_groups.py 144 micrographs.csv`)
 
 As a starting point, set `k` as the number of holes you see in your lower magnification images used for exposure magnification targeting. Once you run the script and see the result scatterplot, hopefully you will have a better idea of what number `k` should be for your dataset.
 
