@@ -34,11 +34,12 @@ Extract filename, image_shift_x, image_shift_y. Save as `micrographs.csv`.
 `conda create -n km_beamtilt -c conda-forge scikit-learn pandas matplotlib`  
 `conda activate km_beamtilt`
 
-## Run `kmeans_groups.py`
-Open `kmeans_groups.py` and set numbers of clusters (`k`) and the input csv file (`mic_csv`).  
-I recommend starting from the number of holes you see in your lower magnification images used for exposure targeting. Once you run the script and see the result scatterplot, you will hopefully have a better idea of what number `k` should be for your dataset.
+## Running `kmeans_groups.py`
+Usage: `kmeans_groups.py k inputcsv`
 
-The script saves `km_groups.csv`, `km_centers.csv`, and `km_plot.png`.  
+As a starting point, set `k` as the number of holes you see in your lower magnification images used for exposure magnification targeting. Once you run the script and see the result scatterplot, hopefully you will have a better idea of what number `k` should be for your dataset.
+
+The script will save `km_groups.csv`, `km_centers.csv`, and `km_plot.png`.  
 `km_groups.csv​` outputs filenames and corresponding class numbers.  
 `​km_centers.csv​` contains the XY coordinates of the cluster centers.  
 `​km_plot.png`​ visualizes the result. It plots the cluster centroids and the imageshift XY coordinates colored by groups. Each dot represents one micrograph.
@@ -57,6 +58,7 @@ If the symlinks have UIDs added by cryoSPARC, remove them.
 `​for file in *mrc; do mv "$file" "${file:22}"; done​`
 
 You might also want to edit the filenames in `km_groups.csv​` to match the micrograph names to the symlinked micrographs (e.g. from `*enn.mrc` to `*enn.frames_patch_aligned_doseweighted.mrc`).
+
 ### Run `add_class.sh​`
 Open the script and edit `csvfile=""` for the input.  
 In this example, the script will add the class identifiers before the .mrc extension (e.g. `*doseweighted_001.mrc`).
