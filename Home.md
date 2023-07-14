@@ -60,8 +60,8 @@ If the symlinks have UIDs added by cryoSPARC, remove them.
 You might also want to edit the filenames in `km_groups.csv​` to match the micrograph names to the symlinked micrographs (e.g. from `*enn.mrc` to `*enn.frames_patch_aligned_doseweighted.mrc`).
 
 ### Run `add_class.sh​`
-Open the script and edit `csvfile=""` for the input.  
-In this example, the script will add the class identifiers before the .mrc extension (e.g. `*doseweighted_001.mrc`).
+In this example, the script will add the class identifiers before the .mrc extension (e.g. `*doseweighted_001.mrc`).  
+`add_class.sh -d mics -i km_groups_01.csv`
 ## cryoSPARC
 Import the micrographs back in cryoSPARC by giving the path for the renamed symlinks.
 
