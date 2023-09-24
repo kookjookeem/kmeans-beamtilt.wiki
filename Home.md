@@ -1,4 +1,5 @@
 # Beam tilt refinement by image shift groups in cryoSPARC for datasets acquired with the Leginon-Appion suite
+[![DOI](https://zenodo.org/badge/598765943.svg)](https://zenodo.org/badge/latestdoi/598765943)
 
 Grouped beam tilt refinement by image shift groups has been useful for cases when hardware coma correction was not sufficiently calibrated at the time of data acquisition. Previously, we used K-Means clustering algorithm to group micrographs by their image shift XY coordinates, edited `.star` files for RELION, and ran CTFRefine. However, the refined per-group CTF parameters calculated by RELION are lost when the particles are imported back to cryoSPARC, and this practically forced me to use RELION if/when CTFRefine made resolution improvements in subsequent refinements.
 
